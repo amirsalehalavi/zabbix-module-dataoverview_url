@@ -1,0 +1,25 @@
+{
+	"manifest_version": 1.0,
+	"id": "dataover_url",
+	"type": "widget",
+	"name": "Data overview (+URL)",
+	"namespace": "DataOverUrl",
+	"version": "1.0",
+	"author": "Amir Saleh Alavi (sms_alavinekoo@yahoo.com)",
+	"description": "Data overview widget with an added column that shows a hyperlinked value from a host inventory field.",
+	"widget": {
+		"in": {
+			"hostids": {
+				"type": "_hostids"
+			},
+			"groupids": {
+				"type": "_hostgroupids"
+			}
+		}
+	},
+	"actions": {
+		"widget.dataover_url.view": {
+			"class": "WidgetView"
+		}
+	}
+}
